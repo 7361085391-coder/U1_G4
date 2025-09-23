@@ -19,5 +19,8 @@ V2;Oscuridad;2;5ml;5;0;0;0;4;4;5;5;5
 V2;Oscuridad;3;5ml;5;0;0;0;3;4;4;5;5
 V2;Oscuridad;4;5ml;5;0;0;0;3;3;4;5;5
 V2;Oscuridad;5;5ml;5;0;0;0;4;4;5;5;5
-;;;;;;;;;;;;
-;;;;;;;;;;;;
+
+abreviatura	significado
+total_germinadas	total de semillas germinadas
+ml de agua	milimetros de agua
+nr_de_semillas	numero de semillas
