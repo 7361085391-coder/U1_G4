@@ -1,0 +1,23 @@
+variedad;tratamiento;repeticion;ml de agua;nr_de_semillas;dia 1;dia 2;dia 3;dia 4;dia 5;dia 6;dia 7;total_germinadas
+V1;Luz;1;5ml;5;0;0;0;1;1;0;1;3
+V1;Luz;2;5ml;5;0;0;0;2;1;1;0;4
+V1;Luz;3;5ml;5;0;0;0;0;0;1;3;4
+V1;Luz;4;5ml;5;0;0;0;0;2;2;1;5
+V1;Luz;5;5ml;5;0;0;0;0;1;0;2;3
+V1;Oscuridad;1;5ml;5;0;0;0;3;3;4;5;5
+V1;Oscuridad;2;5ml;5;0;0;0;4;4;5;5;5
+V1;Oscuridad;3;5ml;5;0;0;0;4;4;4;5;5
+V1;Oscuridad;4;5ml;5;0;0;0;4;5;5;5;5
+V1;Oscuridad;5;5ml;5;0;0;0;5;5;5;5;5
+V2;Luz;1;5ml;5;0;0;0;0;3;1;1;5
+V2;Luz;2;5ml;5;0;0;0;0;3;2;0;5
+V2;Luz;3;5ml;5;0;0;0;0;3;1;1;5
+V2;Luz;4;5ml;5;0;0;0;2;2;1;0;5
+V2;Luz;5;5ml;5;0;0;0;1;0;2;1;4
+V2;Oscuridad;1;5ml;5;0;0;0;4;4;5;5;5
+V2;Oscuridad;2;5ml;5;0;0;0;4;4;5;5;5
+V2;Oscuridad;3;5ml;5;0;0;0;3;4;4;5;5
+V2;Oscuridad;4;5ml;5;0;0;0;3;3;4;5;5
+V2;Oscuridad;5;5ml;5;0;0;0;4;4;5;5;5
+;;;;;;;;;;;;
+;;;;;;;;;;;;
